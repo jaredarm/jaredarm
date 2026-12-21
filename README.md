@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @jaredarm
-- 👀 I’m interested in Programming, Engineering, Tech, Cycling 
-- 🌱 I’m currently learning computer science through OSSU https://github.com/ossu/computer-science
+- 👀 I’m interested in Programming, Engineering, Tech, Cycling, Pokémon,
 <!---
 - 💞️ I’m looking to collaborate on nothing at the moment...
 - 📫 How to reach me
